@@ -4,6 +4,7 @@ designer & engineer interested in building thoughtful things for people.
 
 - designing @ baba
 - campus lead @ figma
+- design lead @ hack the north 2027
 - systems design engineering @ waterloo
 
 currently exploring interaction design, creative coding, and the little details that make digital experiences feel alive.
